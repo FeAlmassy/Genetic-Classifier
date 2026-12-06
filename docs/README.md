@@ -6,7 +6,8 @@ Explanation of the algorithm implemented in this library, with mathematical nota
 |---|---|
 | `genetic_algorithm.md` | Markdown document, with formulas rendered by GitHub |
 | `genetic_algorithm.tex` | Same content in LaTeX, to build a PDF |
-| `genetic_classifier_guide_pt.pdf` | Full user guide (in Portuguese): how the algorithm works, how to use the library, and worked examples |
+| `genetic_classifier_guide_en.pdf` | Full user guide (in English): how the algorithm works, how to use the library, and worked examples |
+| `genetic_classifier_guide_pt.pdf` | Same guide in Portuguese |
 
 ## What the document covers
 
